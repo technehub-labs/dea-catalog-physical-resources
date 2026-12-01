@@ -1,7 +1,17 @@
 name: validate-authorship
 
-# Authorship Cardinal Rule gate (CR-BP-118; AUT-001..003). Vendored copies
-# preferred; pinned metaframework fetch as fallback.
+# Authorship cardinal rules (open contribution + maintainer
+# review). Runs the per-repo authorship gate (AUT-001..003) against
+# the live tree on every push and PR. The gate enforces:
+#   AUT-001: every authorship-bearing field that is present must carry
+#            a non-empty value. ANY contributor identity is allowed,
+#            including AI agents and tools.
+#   AUT-002: every authored contribution surface must record review by
+#            the maintainer, Emmanuel A. Otchere (**Reviewer** in CR
+#            docs, audit.reviewed_by in records).
+#   AUT-003: unresolved template placeholders are advisory (blocking
+#            under --strict) unless the field opts in.
+# Per-repo registry: reconciliation/authorship-fields.yaml.
 
 on:
   push:
@@ -14,23 +24,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+
+      - uses: actions/setup-python@v4
         with:
           python-version: "3.12"
-      - name: Fetch dea-metaframework (pinned; fallback for vendored copies)
-        uses: actions/checkout@v4
-        with:
-          repository: technehub-labs/dea-metaframework
-          ref: v2.6.0
-          path: .metaframework
-      - name: Prefer vendored gate copies
+
+      - name: Run authorship cardinal rule gate (AUT-001..003)
         run: |
-          set -euo pipefail
-          if [ ! -f scripts/check_authorship.py ]; then
-            cp .metaframework/scripts/check_authorship.py scripts/
-          fi
-          if [ ! -f reconciliation/authorship-fields.yaml ]; then
-            cp .metaframework/reconciliation/authorship-fields.yaml reconciliation/
-          fi
-      - name: Authorship Cardinal Rule gate (AUT-001..003)
-        run: python3 scripts/check_authorship.py --strict
+          python3 scripts/check_authorship.py --strict
+
+      - name: Run authorship gate unit tests
+        if: always()
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pytest tests/test_check_authorship.py -q

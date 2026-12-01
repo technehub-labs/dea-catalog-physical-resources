@@ -64,4 +64,4 @@ python3 scripts/check_authorship.py --strict
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md). Every change lands through a
-change request; the authorship cardinal rule is gate-enforced.
+change request; the authorship cardinal rules are gate-enforced.
