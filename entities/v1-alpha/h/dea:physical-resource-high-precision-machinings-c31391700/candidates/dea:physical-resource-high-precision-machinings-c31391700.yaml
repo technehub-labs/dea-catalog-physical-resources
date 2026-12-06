@@ -1,0 +1,36 @@
+id: dea:physical-resource-high-precision-machinings-c31391700
+type: PhysicalResource
+name: High precision machinings (UNSPSC 31391700)
+description: High precision machinings — a UNSPSC v24 class (segment 31 Manufacturing Components and Supplies;
+  family 3139 Machinings) classifying tangible physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '31391700'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 31391700 ''High precision machinings'' (segment 31 ''Manufacturing Components
+      and Supplies'', family 3139 ''Machinings''); United Nations Standard Products and Services Code
+      (https://unspsc.org); public dataset: Oklahoma State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '31'
+    segment: Manufacturing Components and Supplies
+    family_code: '3139'
+    family: Machinings
+    class_code: '31391700'
+    class: High precision machinings
+  industries:
+  - cross-industry
+  - manufacturing
+  sub_classification: UNSPSC segment 31 'Manufacturing Components and Supplies' / family 3139 'Machinings'
+tags:
+- unspsc
+- segment-31
+- manufacturing

@@ -1,0 +1,36 @@
+id: dea:physical-resource-stainless-steel-forgings-c31132600
+type: PhysicalResource
+name: Stainless steel forgings (UNSPSC 31132600)
+description: Stainless steel forgings — a UNSPSC v24 class (segment 31 Manufacturing Components and Supplies;
+  family 3113 Forgings) classifying tangible physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '31132600'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 31132600 ''Stainless steel forgings'' (segment 31 ''Manufacturing Components
+      and Supplies'', family 3113 ''Forgings''); United Nations Standard Products and Services Code (https://unspsc.org);
+      public dataset: Oklahoma State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '31'
+    segment: Manufacturing Components and Supplies
+    family_code: '3113'
+    family: Forgings
+    class_code: '31132600'
+    class: Stainless steel forgings
+  industries:
+  - cross-industry
+  - manufacturing
+  sub_classification: UNSPSC segment 31 'Manufacturing Components and Supplies' / family 3113 'Forgings'
+tags:
+- unspsc
+- segment-31
+- manufacturing

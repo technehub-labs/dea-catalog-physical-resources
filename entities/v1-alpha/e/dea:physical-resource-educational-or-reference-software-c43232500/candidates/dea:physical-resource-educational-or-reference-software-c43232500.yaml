@@ -1,0 +1,38 @@
+id: dea:physical-resource-educational-or-reference-software-c43232500
+type: PhysicalResource
+name: Educational or reference software (UNSPSC 43232500)
+description: Educational or reference software — a UNSPSC v24 class (segment 43 Information Technology
+  Broadcasting and Telecommunications; family 4323 Software) classifying tangible physical resources of
+  this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '43232500'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 43232500 ''Educational or reference software'' (segment 43 ''Information
+      Technology Broadcasting and Telecommunications'', family 4323 ''Software''); United Nations Standard
+      Products and Services Code (https://unspsc.org); public dataset: Oklahoma State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '43'
+    segment: Information Technology Broadcasting and Telecommunications
+    family_code: '4323'
+    family: Software
+    class_code: '43232500'
+    class: Educational or reference software
+  industries:
+  - cross-industry
+  - technology-telecom
+  sub_classification: UNSPSC segment 43 'Information Technology Broadcasting and Telecommunications' /
+    family 4323 'Software'
+tags:
+- unspsc
+- segment-43
+- technology-telecom

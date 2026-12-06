@@ -11,3 +11,4 @@ This index tracks every change request that lands on this repository.
 
 Series tag `CR-PHR-CAT-NN`, sequential. Cross-repo CRs that touch this
 repository are recorded here with their home-repo identifier.
+| [CR-PHR-CAT-02](CR-PHR-CAT-02-unspsc-corpus.md) | UNSPSC Goods Corpus (2,137 candidates) | **Landed (this PR)** | UNSPSC v24 goods segments 10-56 as candidate-state records (candidates/ subtrees); per-record published-document evidence, cross-industry + segment-industry pair, sub-classification denoted; shard-aware toolchain re-vendored; canonical admission = CR-PHR-CAT-03. |

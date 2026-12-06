@@ -1,0 +1,39 @@
+id: dea:physical-resource-organic-derivatives-and-substituted-compounds-c12352100
+type: PhysicalResource
+name: Organic derivatives and substituted compounds (UNSPSC 12352100)
+description: Organic derivatives and substituted compounds — a UNSPSC v24 class (segment 12 Chemicals
+  including Bio Chemicals and Gas Materials; family 1235 Compounds and mixtures) classifying tangible
+  physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '12352100'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 12352100 ''Organic derivatives and substituted compounds'' (segment 12
+      ''Chemicals including Bio Chemicals and Gas Materials'', family 1235 ''Compounds and mixtures'');
+      United Nations Standard Products and Services Code (https://unspsc.org); public dataset: Oklahoma
+      State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '12'
+    segment: Chemicals including Bio Chemicals and Gas Materials
+    family_code: '1235'
+    family: Compounds and mixtures
+    class_code: '12352100'
+    class: Organic derivatives and substituted compounds
+  industries:
+  - cross-industry
+  - chemicals
+  sub_classification: UNSPSC segment 12 'Chemicals including Bio Chemicals and Gas Materials' / family
+    1235 'Compounds and mixtures'
+tags:
+- unspsc
+- segment-12
+- chemicals

@@ -1,0 +1,39 @@
+id: dea:physical-resource-pedal-powered-vehicles-c25161500
+type: PhysicalResource
+name: Pedal powered vehicles (UNSPSC 25161500)
+description: Pedal powered vehicles — a UNSPSC v24 class (segment 25 Commercial and Military and Private
+  Vehicles and their Accessories and Components; family 2516 Non motorized cycles) classifying tangible
+  physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '25161500'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 25161500 ''Pedal powered vehicles'' (segment 25 ''Commercial and Military
+      and Private Vehicles and their Accessories and Components'', family 2516 ''Non motorized cycles'');
+      United Nations Standard Products and Services Code (https://unspsc.org); public dataset: Oklahoma
+      State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '25'
+    segment: Commercial and Military and Private Vehicles and their Accessories and Components
+    family_code: '2516'
+    family: Non motorized cycles
+    class_code: '25161500'
+    class: Pedal powered vehicles
+  industries:
+  - cross-industry
+  - transport
+  sub_classification: UNSPSC segment 25 'Commercial and Military and Private Vehicles and their Accessories
+    and Components' / family 2516 'Non motorized cycles'
+tags:
+- unspsc
+- segment-25
+- transport
