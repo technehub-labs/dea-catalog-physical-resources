@@ -1,0 +1,42 @@
+# Completion tools and equipment (UNSPSC 20121400)
+
+> Completion tools and equipment — a UNSPSC v24 class (segment 20 Mining and Well Drilling Machinery and Accessories; family 2012 Oil and gas drilling and exploration equipment) classifying tangible physical resources of this kind across industries.
+
+**Record id:** `dea:physical-resource-completion-tools-and-equipment-c20121400`
+**Type:** PhysicalResource | **Lifecycle:** active (v0.1.0)
+**Path:** `entities/v1-alpha/c/dea:physical-resource-completion-tools-and-equipment-c20121400/dea:physical-resource-completion-tools-and-equipment-c20121400.yaml` (derived from the id; entity-storage-layout.md §5)
+
+Completion tools and equipment — a UNSPSC v24 class (segment 20 Mining and Well Drilling Machinery and Accessories; family 2012 Oil and gas drilling and exploration equipment) classifying tangible physical resources of this kind across industries.
+
+## Identity
+
+- **Canonical id:** `dea:physical-resource-completion-tools-and-equipment-c20121400`
+- **Name:** Completion tools and equipment (UNSPSC 20121400)
+- **Type:** PhysicalResource
+- **Version:** 0.1.0
+- **Lifecycle:** active
+
+## Evidence
+
+- published-document: UNSPSC v24 class 20121400 'Completion tools and equipment' (segment 20 'Mining and Well Drilling Machinery and Accessories', family 2012 'Oil and gas drilling and exploration equipment'); United Nations Standard Products and Services Code (https://unspsc.org); public dataset: Oklahoma State UNSPSC codes (data.ok.gov)
+
+Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim from the source dataset with segment and family context.
+
+## Classification-or-relationships
+
+- **Industries:** cross-industry, mining (cross-industry basis; segment industry extension)
+- **Sub-classification:** UNSPSC segment 20 'Mining and Well Drilling Machinery and Accessories' / family 2012 'Oil and gas drilling and exploration equipment'
+- **UNSPSC:** segment 20 / family 2012 / class 20121400
+
+Deferred: relationship bindings (realizes / consumes / produces) land at
+canonical admission (CR-PHR-CAT-03); this record carries classification
+only (0..* deferral conformant with the metamodel relationship contract).
+
+## Provenance
+
+Canonical record (admitted) (CR-PHR-CAT-02). Admitted with the ladder passage by CR-PHR-CAT-03.
+
+## Governance
+
+- **Catalog:** technehub-labs/dea-catalog-physical-resources
+- **Admission:** admitted by CR-PHR-CAT-03 (evidence-gated population per docs/FOUNDATIONS.md §7).

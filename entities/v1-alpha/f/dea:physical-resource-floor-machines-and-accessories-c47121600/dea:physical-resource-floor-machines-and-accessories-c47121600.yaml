@@ -1,0 +1,62 @@
+id: dea:physical-resource-floor-machines-and-accessories-c47121600
+type: PhysicalResource
+name: Floor machines and accessories (UNSPSC 47121600)
+description: Floor machines and accessories — a UNSPSC v24 class (segment 47 Cleaning Equipment and Supplies;
+  family 4712 Janitorial equipment) classifying tangible physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: active
+external_references:
+- system: UNSPSC
+  identifier: '47121600'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 47121600 ''Floor machines and accessories'' (segment 47 ''Cleaning Equipment
+      and Supplies'', family 4712 ''Janitorial equipment''); United Nations Standard Products and Services
+      Code (https://unspsc.org); public dataset: Oklahoma State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '47'
+    segment: Cleaning Equipment and Supplies
+    family_code: '4712'
+    family: Janitorial equipment
+    class_code: '47121600'
+    class: Floor machines and accessories
+  industries:
+  - cross-industry
+  - facilities
+  sub_classification: UNSPSC segment 47 'Cleaning Equipment and Supplies' / family 4712 'Janitorial equipment'
+  status: active
+  admission:
+    cr: CR-PHR-CAT-03
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+    basis: evidence cited per record (published-document sources); ladder passage completed at admission
+tags:
+- unspsc
+- segment-47
+- facilities
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  source_and_evidence: Candidate corpus admission; evidence sources cited per record.
+  review_date: '2026-12-06'
