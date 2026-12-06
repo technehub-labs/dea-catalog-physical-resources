@@ -1,0 +1,42 @@
+# Camera accessories (UNSPSC 45121600)
+
+> Camera accessories — a UNSPSC v24 class (segment 45 Printing and Photographic and Audio and Visual Equipment and Supplies; family 4512 Photographic or filming or video equipment) classifying tangible physical resources of this kind across industries.
+
+**Record id:** `dea:physical-resource-camera-accessories-c45121600`
+**Type:** PhysicalResource | **Lifecycle:** active (v0.1.0)
+**Path:** `entities/v1-alpha/c/dea:physical-resource-camera-accessories-c45121600/dea:physical-resource-camera-accessories-c45121600.yaml` (derived from the id; entity-storage-layout.md §5)
+
+Camera accessories — a UNSPSC v24 class (segment 45 Printing and Photographic and Audio and Visual Equipment and Supplies; family 4512 Photographic or filming or video equipment) classifying tangible physical resources of this kind across industries.
+
+## Identity
+
+- **Canonical id:** `dea:physical-resource-camera-accessories-c45121600`
+- **Name:** Camera accessories (UNSPSC 45121600)
+- **Type:** PhysicalResource
+- **Version:** 0.1.0
+- **Lifecycle:** active
+
+## Evidence
+
+- published-document: UNSPSC v24 class 45121600 'Camera accessories' (segment 45 'Printing and Photographic and Audio and Visual Equipment and Supplies', family 4512 'Photographic or filming or video equipment'); United Nations Standard Products and Services Code (https://unspsc.org); public dataset: Oklahoma State UNSPSC codes (data.ok.gov)
+
+Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim from the source dataset with segment and family context.
+
+## Classification-or-relationships
+
+- **Industries:** cross-industry, media-printing (cross-industry basis; segment industry extension)
+- **Sub-classification:** UNSPSC segment 45 'Printing and Photographic and Audio and Visual Equipment and Supplies' / family 4512 'Photographic or filming or video equipment'
+- **UNSPSC:** segment 45 / family 4512 / class 45121600
+
+Deferred: relationship bindings (realizes / consumes / produces) land at
+canonical admission (CR-PHR-CAT-03); this record carries classification
+only (0..* deferral conformant with the metamodel relationship contract).
+
+## Provenance
+
+Canonical record (admitted) (CR-PHR-CAT-02). Admitted with the ladder passage by CR-PHR-CAT-03.
+
+## Governance
+
+- **Catalog:** technehub-labs/dea-catalog-physical-resources
+- **Admission:** admitted by CR-PHR-CAT-03 (evidence-gated population per docs/FOUNDATIONS.md §7).
