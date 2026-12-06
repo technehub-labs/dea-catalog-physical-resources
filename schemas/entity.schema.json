@@ -182,7 +182,7 @@
               },
               "actor": {
                 "type": "string",
-                "description": "Authorship-bearing field (AUT rules)."
+                "description": "Authorship-bearing field: any contributor, human or AI agent/tool; maintainer-reviewed before publication (AUT rules)."
               }
             }
           }

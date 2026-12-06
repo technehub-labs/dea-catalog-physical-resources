@@ -1,0 +1,39 @@
+id: dea:physical-resource-face-and-head-protection-c46181700
+type: PhysicalResource
+name: Face and head protection (UNSPSC 46181700)
+description: Face and head protection — a UNSPSC v24 class (segment 46 Defense and Law Enforcement and
+  Security and Safety Equipment and Supplies; family 4618 Personal safety and protection) classifying
+  tangible physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '46181700'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 46181700 ''Face and head protection'' (segment 46 ''Defense and Law Enforcement
+      and Security and Safety Equipment and Supplies'', family 4618 ''Personal safety and protection'');
+      United Nations Standard Products and Services Code (https://unspsc.org); public dataset: Oklahoma
+      State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '46'
+    segment: Defense and Law Enforcement and Security and Safety Equipment and Supplies
+    family_code: '4618'
+    family: Personal safety and protection
+    class_code: '46181700'
+    class: Face and head protection
+  industries:
+  - cross-industry
+  - defense-security
+  sub_classification: UNSPSC segment 46 'Defense and Law Enforcement and Security and Safety Equipment
+    and Supplies' / family 4618 'Personal safety and protection'
+tags:
+- unspsc
+- segment-46
+- defense-security

@@ -1,0 +1,39 @@
+id: dea:physical-resource-gas-liquid-contacting-systems-c23201000
+type: PhysicalResource
+name: Gas liquid contacting systems (UNSPSC 23201000)
+description: Gas liquid contacting systems — a UNSPSC v24 class (segment 23 Industrial Manufacturing and
+  Processing Machinery and Accessories; family 2320 Mass transfer equipment) classifying tangible physical
+  resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '23201000'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 23201000 ''Gas liquid contacting systems'' (segment 23 ''Industrial Manufacturing
+      and Processing Machinery and Accessories'', family 2320 ''Mass transfer equipment''); United Nations
+      Standard Products and Services Code (https://unspsc.org); public dataset: Oklahoma State UNSPSC
+      codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '23'
+    segment: Industrial Manufacturing and Processing Machinery and Accessories
+    family_code: '2320'
+    family: Mass transfer equipment
+    class_code: '23201000'
+    class: Gas liquid contacting systems
+  industries:
+  - cross-industry
+  - manufacturing
+  sub_classification: UNSPSC segment 23 'Industrial Manufacturing and Processing Machinery and Accessories'
+    / family 2320 'Mass transfer equipment'
+tags:
+- unspsc
+- segment-23
+- manufacturing

@@ -9,6 +9,7 @@
 | **Programme** | Org-wide catalog advancement |
 | **Repository** | `technehub-labs/dea-catalog-physical-resources` |
 | **Author** | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | **Date** | 2026-11-02 |
 | **Depends on** | dea-metaframework catalog-kit generator CR |
 | **Trigger** | Org-wide catalog advancement programme: advance this repository from initial state to the reputable-foundation standard with initial entities to follow under evidence-only admission. |

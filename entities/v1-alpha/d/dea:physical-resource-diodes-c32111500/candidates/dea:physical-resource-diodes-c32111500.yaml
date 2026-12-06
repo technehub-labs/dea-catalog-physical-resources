@@ -1,0 +1,37 @@
+id: dea:physical-resource-diodes-c32111500
+type: PhysicalResource
+name: Diodes (UNSPSC 32111500)
+description: Diodes — a UNSPSC v24 class (segment 32 Electronic Components and Supplies; family 3211 Discrete
+  semiconductor devices) classifying tangible physical resources of this kind across industries.
+version: 0.1.0
+lifecycle_status: proposed
+external_references:
+- system: UNSPSC
+  identifier: '32111500'
+evidence:
+  sources:
+  - kind: published-document
+    reference: 'UNSPSC v24 class 32111500 ''Diodes'' (segment 32 ''Electronic Components and Supplies'',
+      family 3211 ''Discrete semiconductor devices''); United Nations Standard Products and Services Code
+      (https://unspsc.org); public dataset: Oklahoma State UNSPSC codes (data.ok.gov)'
+  rationale: Class entry in the published UNSPSC v24 code tree; the code and title are carried verbatim
+    from the source dataset with segment and family context.
+metadata:
+  catalog: technehub-labs/dea-catalog-physical-resources
+  metamodel_version: v0.8.0
+  unspsc:
+    segment_code: '32'
+    segment: Electronic Components and Supplies
+    family_code: '3211'
+    family: Discrete semiconductor devices
+    class_code: '32111500'
+    class: Diodes
+  industries:
+  - cross-industry
+  - electronics
+  sub_classification: UNSPSC segment 32 'Electronic Components and Supplies' / family 3211 'Discrete semiconductor
+    devices'
+tags:
+- unspsc
+- segment-32
+- electronics
